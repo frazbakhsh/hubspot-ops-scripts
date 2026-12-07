@@ -1,0 +1,7 @@
+# Script output contains real account data
+demo-audit.json
+linkedin-results.csv
+*.csv
+
+.env
+node_modules/
